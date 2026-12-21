@@ -2,38 +2,29 @@
 
 🎓 B.Tech Computer Science Student | 📊 Aspiring Data Analyst
 
-### 💻 Skills
-- Python
-- C
-- Java
-- MySQL
-- Microsoft Excel
-- Power BI
+*Turning curiosity into knowledge and data into insights!* ✨
 
-### 🌱 Currently Learning
-- Microsoft Excel
-- Power BI
-- SQL
-- Python
+### 🛠️ Technologies & Tools
+- **Programming:** Python, C, Java
+- **Database & Query Language:** SQL
+- **Data Analytics:** Microsoft Excel, Power BI
+
+### 💡 Areas of Interest
+- Data Analytics
+- Data Visualization
+- Artificial Intelligence
+- Problem Solving
 
 ### 🎯 Career Goal
+To become a skilled Data Analyst by developing strong analytical skills and turning data into meaningful insights that support better decision-making.
 
-To become a skilled Data Analyst by developing strong analytical skills, gaining hands-on experience with data, and turning data into meaningful insights that support better decision-making.
+### ✨ A Little More About Me
+- 🔍 Curious about discovering insights hidden in data.
+- 📚 Always eager to learn new technologies.
+- 💡 Believe in learning by doing.
+- 🚀 Enjoy taking on new challenges.
 
 ### 🔗 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/sivapriya-sajeev/)
 
-<!--
-**sivapriya-s658/sivapriya-s658** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
